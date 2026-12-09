@@ -70,7 +70,7 @@ in
 
         bench = [
           wrk
-        ] ++ lib.optionals pkgs.stdenv.isLinux [
+        ] ++ lib.optionals pkgs.stdenv.hostPlatform.isLinux [
           linuxPackages.perf
         ];
 

@@ -96,7 +96,7 @@ in
         };
       }
 
-      (lib.mkIf pkgs.stdenv.isLinux {
+      (lib.mkIf pkgs.stdenv.hostPlatform.isLinux {
         packages = {
           attic-server-image = pkgs.dockerTools.buildImage {
             name = "attic-server";
